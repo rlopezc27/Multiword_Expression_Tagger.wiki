@@ -18,8 +18,8 @@
 ### Work Plan
 |GSoC Week | Tasks|
 | ------------- |:-------------:|
-| Week 1 |+ a |
-| Week 2|* |
+| Week 1 | * * |
+| Week 2|* *  |
 | Week 3|* |
 | Week 4
 | **First Deliverable:** |* |
