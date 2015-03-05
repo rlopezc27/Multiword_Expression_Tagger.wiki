@@ -1,7 +1,7 @@
 ## Contact information ##
 **Name:**  Roque Enrique López Condori
 
-**Email: ** rlopezc27@gmail.com
+**Email:** rlopezc27@gmail.com
 
 **IRC: ** Roque
 
