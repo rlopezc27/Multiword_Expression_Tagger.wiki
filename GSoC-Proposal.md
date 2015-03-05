@@ -15,15 +15,9 @@
 ### Description
 
 ### Work Plan
-{| class="wikitable" border="1"
-|-
-! GSoC Week
-! Tasks
-|-
-| Week 1 
-| 
-* Collect data for English language (slangs, tweets for the Trigram Language Model, etc.).
-* Collect data for Spanish language (slangs, tweets for the Trigram Language Model, etc.).
+|GSoC Week | Tasks|
+| Week 1 |*
+* Collect |
 |-
 | Week 2
 | 
