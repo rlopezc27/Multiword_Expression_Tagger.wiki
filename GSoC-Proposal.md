@@ -13,7 +13,16 @@
 
 ## Proposal 
 ### Description
-
+{|
+|Orange
+|Apple
+|-
+|Bread
+|Pie
+|-
+|Butter
+|Ice cream 
+|}
 ### Work Plan
 |GSoC Week | Tasks|
 | Week 1 |*
