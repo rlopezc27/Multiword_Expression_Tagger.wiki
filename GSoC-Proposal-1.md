@@ -1,4 +1,4 @@
-== Contact information ==
+## Contact information ##
 
 '''Name: ''' Roque Enrique López Condori
 
