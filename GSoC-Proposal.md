@@ -5,7 +5,7 @@
 
 **Email:** rlopezc27@gmail.com
 
-**IRC:** roque
+**IRC Nickname:** roque
 
 **Personal page:** http://maskaygroup.com/rlopez/
 
