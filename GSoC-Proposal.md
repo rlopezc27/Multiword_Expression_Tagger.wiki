@@ -18,26 +18,16 @@
 | col 2 is      | centered      |   $12 |
 | zebra stripes | are neat      |    $1 |
 ### Description
-{|
-|Orange
-|Apple
-|-
-|Bread
-|Pie
-|-
-|Butter
-|Ice cream 
-|}
+
 ### Work Plan
 |GSoC Week | Tasks|
-| Week 1 |*
-* Collect |
-|-
-| Week 2
-| 
-* Implementations of the 10 sub-modules for English and Spanish (Part 1).
-|-
-| Week 3
+| ------------- |:-------------:|
+| Week 1 |* |
+| Week 2|* |
+| Week 3|* |
+
+
+
 | 
 * Implementations of the 10 sub-modules for English and Spanish (Part 2).
 * Compare the new Apertium’s results with other machines translations systems for improvement (English and Spanish).
