@@ -1,5 +1,3 @@
-* auto-gen TOC:
-{:toc}
 # Python Tagger for Multiword Expression Lexicon
 
 ## Contact information ##
