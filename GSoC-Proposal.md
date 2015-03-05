@@ -3,9 +3,9 @@
 
 **Email:** rlopezc27@gmail.com
 
-**IRC: ** Roque
+**IRC:** roque
 
-**Personal page: ** http://maskaygroup.com/rlopez/
+**Personal page:** http://maskaygroup.com/rlopez/
 
-**Github repo: ** http://nilc.icmc.usp.br/nilc/pessoas/rlopez/
+**Github repo:** http://nilc.icmc.usp.br/nilc/pessoas/rlopez/
 
