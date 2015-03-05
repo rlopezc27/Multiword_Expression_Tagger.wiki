@@ -1,3 +1,5 @@
+# Python Tagger for Multiword Expression Lexicon
+
 ## Contact information ##
 **Name:**  Roque Enrique López Condori
 
@@ -9,4 +11,7 @@
 
 **Github repo:** http://nilc.icmc.usp.br/nilc/pessoas/rlopez/
 
-# Description
+## Proposal 
+### Description
+
+### Work Plan
