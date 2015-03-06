@@ -7,9 +7,9 @@
 
 **IRC Nickname:** roque
 
-**Personal page:** http://maskaygroup.com/rlopez/
+**Personal page:** http://nilc.icmc.usp.br/nilc/pessoas/rlopez/
 
-**Github repo:** http://nilc.icmc.usp.br/nilc/pessoas/rlopez/
+**Github repo:** https://github.com/rlopezc27
 
 ## Proposal 
 
